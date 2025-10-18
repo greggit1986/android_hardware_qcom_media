@@ -46,8 +46,7 @@ extern "C" {
  * for this header file to compile successfully 
  */
 
-#include <OMX_IVCommon.h>
-
+#include "OMX_IVCommon.h"
 
 /**
  * Enumeration used to define the possible video compression codings.  

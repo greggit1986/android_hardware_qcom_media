@@ -42,7 +42,7 @@ ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
                      INCLUDE FILES FOR MODULE
 
 ========================================================================== */
-#include <OMX_Audio.h>
+#include "OMX_Audio.h"
 
 /*========================================================================
 

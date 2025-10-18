@@ -43,7 +43,7 @@ ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
                      INCLUDE FILES FOR MODULE
 
 ========================================================================== */
-#include <OMX_Core.h>
+#include "OMX_Core.h"
 
 /*========================================================================
 

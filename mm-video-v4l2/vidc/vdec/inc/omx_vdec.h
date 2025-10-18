@@ -65,7 +65,7 @@ static ptrdiff_t x;
 //#include <binder/MemoryHeapIon.h>
 //#else
 #endif
-#include <binder/MemoryHeapBase.h>
+#include "../../../../frameworks/native/libs/binder/include/binder/MemoryHeapBase.h"
 #include <nativebase/nativebase.h>
 extern "C" {
 #include <utils/Log.h>
